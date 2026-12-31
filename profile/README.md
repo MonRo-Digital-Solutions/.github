@@ -10,6 +10,15 @@ We help businesses build a stronger digital presence, create engaging customer e
 
 ## Visual portfolio
 
+### Featured website projects
+
+Real-world website projects demonstrating how our design and development work adapts to different industries and brand identities.
+
+| [![Pop Bloom Studio homepage](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/pop-bloom-studio-website.jpg?raw=true)](https://pop-bloom-studio.encouragingmyna513.chatgpt.site/) <br> **[Pop Bloom Studio — view website](https://pop-bloom-studio.encouragingmyna513.chatgpt.site/)** <br> Event décor · Multi-page website <br> Elegant brand styling, handcrafted floral and balloon galleries, responsive navigation, booking inquiry and payment page design. | [![USA Life Shield homepage](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-website.jpg?raw=true)](https://www.usalifeshield.com/) <br> **[USA Life Shield — view archived website](https://www.usalifeshield.com/)** <br> Insurance education · Founder’s earlier digital brand <br> Custom responsive website, insurance education content, visual identity, embedded video and lead-generation journey design. |
+| --- | --- |
+
+*USA Life Shield is shown as an earlier portfolio project; its insurance sales activity is paused, and the former booking form is not active. Explore the page for its website design.*
+
 ### Website design & development
 
 Explore the same eight original website concepts featured in our [official MonRo website portfolio](https://www.monro-digital-solutions.ai/example-designs.html). Select a cover or project title to explore the matching live demonstration.
@@ -31,6 +40,16 @@ Three branded 30-second commercials, shown as 1080p web previews from our 4K pro
 | [![Beyond Ordinary](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l08-preview.jpg?raw=true)](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l08-commercial.mp4) <br> **[Beyond Ordinary — watch or download](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l08-commercial.mp4)** <br> Digital services and cinematic device visuals | [![Make Every Impression Count](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l09-preview.jpg?raw=true)](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l09-commercial.mp4) <br> **[Make Every Impression Count — watch or download](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l09-commercial.mp4)** <br> Brand storytelling and responsive experiences |
 | --- | --- |
 | [![Your Brand on the Big Screen](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l10-preview.jpg?raw=true)](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l10-commercial.mp4) <br> **[Your Brand on the Big Screen — watch or download](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/monro-l10-commercial.mp4)** <br> CTV-ready brand awareness creative | **CTV campaign capabilities** <br> Creative production, campaign configuration, audience targeting and conversion tracking. |
+
+### USA Life Shield — educational video production
+
+Three original digital presenter videos created for the earlier USA Life Shield brand, demonstrating AI-assisted video production, presenter composition, scripting and educational storytelling. Select a thumbnail to view or download the MP4.
+
+| [![Understanding IUL video](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-understanding-iul.jpg?raw=true)](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-understanding-iul.mp4) <br> **[Understanding IUL — watch or download](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-understanding-iul.mp4)** <br> Portrait educational explainer · 41 sec | [![Is an IUL right for you video](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-iul-considerations.jpg?raw=true)](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-iul-considerations.mp4) <br> **[IUL considerations — watch or download](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-iul-considerations.mp4)** <br> Portrait presenter video · 49 sec |
+| --- | --- |
+| [![Personalized illustration explainer video](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-illustration-explainer.jpg?raw=true)](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-illustration-explainer.mp4) <br> **[Personalized illustration explainer — watch or download](https://github.com/MonRo-Digital-Solutions/.github/blob/main/profile/usa-life-shield-illustration-explainer.mp4)** <br> Landscape presenter web preview · 47 sec | **Creative capabilities** <br> Educational scripts, AI presenters, coordinated visual direction, portrait and landscape web video delivery. |
+
+*Archived creative samples only, included to demonstrate digital production capabilities. They are not current insurance offers or financial advice.*
 
 ### Project demos & automation
 
